@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data (do not push the 200 MB dataset)
+data/*
+!data/.gitkeep
+
+# Model weights: push only if small, otherwise use GitHub Releases
+# models/*.pth
+.DS_Store
