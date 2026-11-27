@@ -18,7 +18,7 @@ Add here: confusion matrix image, per-class accuracy, training/validation curves
 - Framework: PyTorch
 - Architecture: [describe layers, e.g. 4 conv blocks + fully connected head]
 - Regularization: data augmentation, dropout, batch normalization
-- Optimizer / loss / epochs: [fill in]
+- Optimizer / loss / epochs: 50
 
 ## Project Structure
 ```
